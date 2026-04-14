@@ -1,0 +1,29 @@
+# Escludi tutto in wp-content
+wp-content/*
+
+# Includi la cartella plugins
+!wp-content/plugins/
+
+# Escludi tutti i plugin
+wp-content/plugins/*
+
+# Includi solo il plugin lesson-booking
+!wp-content/plugins/lesson-booking/
+!wp-content/plugins/lesson-booking/**
+
+# Escludi file comuni di WordPress
+.htaccess
+wp-config.php
+*.log
+
+# Escludi file di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Escludi cartelle IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
